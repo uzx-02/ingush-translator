@@ -1,0 +1,27 @@
+version: v2
+base_model: NM-development/nllb-ce-rus-v0
+data:
+  human_pairs_total: 5741
+  human_upsample_factor: 2
+  wiki_backtrans_raw: 12000
+  wiki_backtrans_filtered: 10738
+  wiki_direction: ru_bt_to_inh_only
+  examples_per_epoch: 29614
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, out_proj, fc1, fc2]
+training:
+  hardware: 2x NVIDIA T4 (DDP)
+  epochs: 4
+  max_len: 160
+  per_gpu_batch_size: 8
+  grad_accum: 2
+  effective_batch_size: 32
+  lr: 3.0e-4
+  scheduler: cosine_with_warmup_6pct
+  label_smoothing: 0.1
+  length_bucketing: true
+  gradient_checkpointing: false
+  avg_epoch_minutes: 8.5
