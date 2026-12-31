@@ -6,13 +6,14 @@
 
 An iterative, open-source effort to build practical neural machine translation for a low-resource North Caucasian language.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Hugging_Face_Space-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/UzeyirX/ingush-translator)
+[![HF Model](https://img.shields.io/badge/Weights-v2_LoRA-blue?logo=huggingface&logoColor=white)](https://huggingface.co/UzeyirX/nllb-inh-ru-lora)
+[![v2 Test ChrF++](https://img.shields.io/badge/v2_Test_ChrF++-28.40_(+8.93)-2ea44f)](results/v2_test_results.json)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](requirements.txt)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.2+-EE4C2C?logo=pytorch&logoColor=white)](requirements.txt)
-[![Current Checkpoint](https://img.shields.io/badge/Checkpoint-v2-FFD21E)](docs/EXPERIMENTS.md)
-[![v2 Test ChrF++](https://img.shields.io/badge/v2_Test_ChrF++-28.40_(+8.93)-2ea44f)](results/v2_test_results.json)
 
-[Benchmarks](#benchmark-results) · [Architecture](#architecture) · [Examples](#translation-examples) · [Quickstart](#quickstart) · [Roadmap](#roadmap)
+[**Live Demo**](https://huggingface.co/spaces/UzeyirX/ingush-translator) · [**Model Weights**](https://huggingface.co/UzeyirX/nllb-inh-ru-lora) · [Benchmarks](#benchmark-results) · [Architecture](#architecture) · [Examples](#translation-examples) · [Quickstart](#quickstart) · [Roadmap](#roadmap)
 
 </div>
 
