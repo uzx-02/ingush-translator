@@ -1,0 +1,30 @@
+[
+  {
+    "epoch": 1,
+    "minutes": 8.7,
+    "loss": 4.7868,
+    "val_inh2ru": 27.59,
+    "val_ru2inh": 28.22
+  },
+  {
+    "epoch": 2,
+    "minutes": 8.6,
+    "loss": 4.06,
+    "val_inh2ru": 29.6,
+    "val_ru2inh": 29.87
+  },
+  {
+    "epoch": 3,
+    "minutes": 8.4,
+    "loss": 3.8662,
+    "val_inh2ru": 29.96,
+    "val_ru2inh": 30.22
+  },
+  {
+    "epoch": 4,
+    "minutes": 8.5,
+    "loss": 3.7863,
+    "val_inh2ru": 30.34,
+    "val_ru2inh": 30.39
+  }
+]
