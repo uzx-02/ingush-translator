@@ -1,0 +1,31 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ML Artifacts (Host these on Hugging Face Hub, NEVER on GitHub)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.zip
+*.tar.gz
+checkpoints/
+models/
+outputs/
+
+# Datasets (Keep raw/large data local or on Hugging Face Datasets)
+data/
+*.parquet
+*.csv
+*.tsv
+*.jsonl
+
+# Secrets & OS Junk
+.env
+.DS_Store
+Thumbs.db

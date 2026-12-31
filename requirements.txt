@@ -1,0 +1,21 @@
+# Core model and inference
+torch>=2.2.0
+transformers>=4.46.0
+peft>=0.13.0
+sentencepiece>=0.2.0
+protobuf>=5.29.1,<7.0.0
+packaging>=24.0
+
+# Data processing and evaluation
+pandas>=2.1.0
+pyarrow>=15.0.0
+sacrebleu>=2.4.0
+tqdm>=4.66.0
+pyyaml>=6.0
+
+# Web demo (app/gradio_demo.py)
+gradio>=4.44.0
+
+# Visualization (scripts/plot_benchmarks.py)
+matplotlib>=3.8.0
+scipy>=1.11.0
